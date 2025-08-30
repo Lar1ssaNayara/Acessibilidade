@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sailor Songz</title>
+
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="p-4">
+    <nav class="container d-flex justify-content-between align-items-center">
+      <div class="logo">SailorSong</div>
+      <ul class="nav">
+        <li class="nav-item"><a class="nav-link" href="#inicio">Início</a></li>
+        <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+        <li class="nav-item"><a class="nav-link" href="#galeria">Galeria</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+      </ul>
+      <div id="acessibilidade" class="menu-acessibilidade">
+        <button id="botao-acessibilidade" type="button" class="btn btn-primary fw-bold rotacao-botao" aria-expanded="false">acessibilidade</button>
+        <div id="opcoes-acessibilidade" class="opcoes-acessibilidade apresenta-lista">
+          <button id="aumentar-fonte" type="button" class="btn btn-primary fw-bold">A+</button>
+          <button id="diminuir-fonte" type="button" class="btn btn-primary fw-bold">A-</button>
+          <button id="alterna-contraste" type="button" class="btn btn-primary fw-bold"><i class="bi bi-shadows"></i></button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container my-5">
+    <section id="inicio" class="hero">
+      <div>
+        <h1>Sailor Song - Gigi Perez</h1>
+        <p class="lead">A emocionante música que conquistou milhões de corações</p>
+        <div class="hero-actions">
+          <a href="#sobre" class="btn-glow">Explorar</a>
+          <a href="#contato" class="btn-ghost">Fale comigo</a>
+        </div>
+      </div>
+      <img src="https://tse4.mm.bing.net/th/id/OIP.hRdj7-q6u9xnSAgJ0NC8bgHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Capa da música Sailor Song de Gigi Perez" class="hero-img">
+    </section>
+
+
+    <section id="sobre" class="section">
+      <h2>Sobre a Música</h2>
+      <p class="section-sub">Conheça os detalhes e curiosidades de "Sailor Song"</p>
+      <div class="grid grid-4">
+        <article class="card">
+          <img src="https://i.ytimg.com/vi/gzngapRm9-g/maxresdefault.jpg" alt="Lançamento de Sailor Song">
+          <div class="cap">
+            <h3>Lançamento</h3>
+          </div>
+          <div class="card-body">
+            <p>"Sailor Song" foi lançada em 15 de março de 2023 como parte do álbum de estreia de Gigi Perez, "How To Catch a Falling Knife". A música rapidamente se tornou um sucesso viral nas plataformas de streaming.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://media.stubhubstatic.com/stubhub-v2-catalog/d_defaultLogo.jpg/t_f-fs-0fv,q_auto:low,f_auto,c_fill,$w_280_mul_3,$h_180_mul_3/categories/150369975/6541079" alt="Gigi Perez cantando">
+          <div class="cap">
+            <h3>Significado</h3>
+          </div>
+          <div class="card-body">
+            <p>A música fala sobre saudade, distância e a espera por um ente querido que está no mar. A letra poética e emocionante explora temas de amor, separação e a conexão com o oceano.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/ae/1d/45/ae1d4502-03a7-1be2-0c2e-084faeab6d8a/24UM1IM08644.crop.jpg/1200x630mv.jpg" alt="Gigi Perez performance">
+          <div class="cap">
+            <h3>Recepção</h3>
+          </div>
+          <div class="card-body">
+            <p>A música recebeu aclamação da crítica e dos fãs, com mais de 50 milhões de streams em todas as plataformas. Foi elogiada por sua produção minimalista e letras profundas.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://img.youtube.com/vi/sIeJ9izEW_c/maxresdefault.jpg" alt="Gigi Perez no estúdio">
+          <div class="cap">
+            <h3>Produção</h3>
+          </div>
+          <div class="card-body">
+            <p>Produzida pela própria Gigi Perez em colaboração com o produtor musical Alex Cortés, a música apresenta uma instrumentação minimalista com destaque para o piano e vocais emotivos.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+
+    <section id="artistas" class="section">
+      <h2>Sobre Gigi Perez</h2>
+      <p class="section-sub">Conheça a artista por trás do sucesso</p>
+      <div class="grid grid-4">
+        <article class="card">
+          <div class="card-body">
+            <div class="card-icon">
+              <i class="bi bi-person-badge"></i>
+            </div>
+            <h3>Biografia</h3>
+            <p>Gigi Perez é uma cantora, compositora e multi-instrumentista americana conhecida por suas letras introspectivas e estilo musical único que mistura folk, pop e elementos indie.</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <div class="card-icon">
+              <i class="bi bi-graph-up"></i>
+            </div>
+            <h3>Carreira</h3>
+            <p>Começou sua carreira postando covers no YouTube em 2018. Seu estilo único e voz distintiva rapidamente conquistaram seguidores, levando ao lançamento de seu primeiro EP em 2021.</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <div class="card-icon">
+              <i class="bi bi-lightning"></i>
+            </div>
+            <h3>Influências</h3>
+            <p>Gigi cita como influências artistas como Joni Mitchell, Fiona Apple, Norah Jones e Jeff Buckley. Sua música combina a sensibilidade folk com elementos contemporâneos de pop alternativo.</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <div class="card-icon">
+              <i class="bi bi-trophy"></i>
+            </div>
+            <h3>Reconhecimento</h3>
+            <p>Com "Sailor Song", Gigi Perez foi indicada ao Prêmio de Artista Revelação no MTV Video Music Awards de 2023 and venceu o Prêmio de Melhor Canção Independente no Independent Music Awards.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="instrumentos" class="section">
+      <div class="card-decorator">
+        <div class="loyalt">CURIOSIDADES</div>
+        <h2>Curiosidades sobre "Sailor Song"</h2>
+        <p class="section-sub">
+          Detalhes fascinantes sobre a criação e o impacto desta música especial
+        </p>
+        <p>
+          <strong>Fatos interessantes:</strong> 
+        </p>
+        <ul>
+          <li>A música foi escrita em apenas uma tarde, durante uma tempestade na costa da Califórnia</li>
+          <li>Gigi Perez revelou que a inspiração veio de sua avó, que esperou por anos pelo retorno de seu avô, um marinheiro</li>
+          <li>O som de ondas no início da música foi gravado por Gigi na praia de Santa Monica</li>
+          <li>"Sailor Song" foi usada em mais de 500 mil vídeos no TikTok, tornando-se um viral na plataforma</li>
+          <li>A música quase não foi incluída no álbum, mas acabou se tornando o single mais popular</li>
+          <li>Gigi Perez performou "Sailor Song" no programa de Jimmy Fallon em junho de 2023</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="galeria" class="section">
+      <h2>Galeria</h2>
+      <p class="section-sub">Momentos especiais de "Sailor Song"</p>
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="card-body">
+            <div class="card-icon">
+              <i class="bi bi-mic"></i>
+            </div>
+            <h3>Sessão de Gravação</h3>
+            <p>O processo de gravação de "Sailor Song" ocorreu em um estúdio íntimo em Los Angeles, onde Gigi Perez capturou a essência crua e emocional da música com equipamentos analógicos vintage.</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <div class="card-icon">
+              <i class="bi bi-camera-reels"></i>
+            </div>
+            <h3>Performance Ao Vivo</h3>
+            <p>A primeira performance ao vivo da música aconteceu no famoso Troubadour Club, onde Gigi emocionou a plateia com uma interpretação intensa e cativante que durou quase 7 minutos.</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <div class="card-icon">
+              <i class="bi bi-image"></i>
+            </div>
+            <h3>Capa do Single</h3>
+            <p>A arte da capa foi criada pela artista visual Marina Hernandez, representando um farol solitário em uma costa rochosa sob um céu estrelado, simbolizando espera e orientação.</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <div class="card-icon">
+              <i class="bi bi-award"></i>
+            </div>
+            <h3>Reconhecimento</h3>
+            <p>Durante a cerimônia de premiação, Gigi Perez dedicou o prêmio de Melhor Canção Independente a todos os marinheiros e suas famílias, destacando a importância da conexão humana.</p>
+          </div>
+        </article>
+      </div>
+      
+      <div class="lyrics-card">
+        <div class="lyrics-content">
+          <h3>Trecho de "Sailor Song"</h3>
+          <div class="lyrics-text">
+            "I'll wait for you, my sailor true<br>
+            Through stormy nights and skies of blue<br>
+            The ocean's song, it calls to me<br>
+            And brings you home from sea to me"
+          </div>
+          <a href="https://www.youtube.com/watch?v=gzngapRm9-g" target="_blank" class="watch-btn">
+            <i class="bi bi-play-circle"></i> Assistir ao vídeo
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato" class="section">
+      <h2>Entre em Contato</h2>
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <div class="formulario">
+            <form>
+              <div class="mb-3">
+                <label for="nome" class="form-label">Nome</label>
+                <input type="text" id="nome" name="nome" class="form-control" placeholder="Seu nome completo">
+              </div>
+              <div class="mb-3">
+                <label for="email" class="form-label">Email</label>
+                <input type="email" id="email" name="email" class="form-control" placeholder="Exemplo212331@gmail.com">
+              </div>
+              <div class="mb-4">
+                <label for="mensagem" class="form-label">Mensagem</label>
+                <textarea id="mensagem" name="mensagem" rows="7" class="form-control" placeholder="Escreva sua mensagem"></textarea>
+              </div>
+              <div class="d-flex gap-3 flex-wrap">
+                <button type="submit" class="btn-glow flex-grow-1">Enviar mensagem</button>
+                <a href="#inicio" class="btn-ghost flex-grow-1 text-center">Voltar ao início</a>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Acesse minhas redes</p>
+    <div class="mb-2">
+      <i class="bi bi-whatsapp"></i>
+      <i class="bi bi-instagram"></i>
+      <i class="bi bi-tiktok"></i>
+    </div>
+    <p class="mt-2">Larissa - 2025 &copy;</p>
+  </footer>
+
+  <script src="./script.js"></script>
+
+</body>
+</html>
